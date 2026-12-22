@@ -22,7 +22,7 @@
   --color-info: #2563A6;
 
   /* Typography */
-  --font-family-base: Inter, Arial, sans-serif;
+  --font-family-base: 'Inter Variable', Arial, sans-serif;
 
   /* Spacing */
   --spacing-1: 4px;
